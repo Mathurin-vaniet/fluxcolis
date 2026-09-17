@@ -4,28 +4,26 @@ export const registerSchema = z.object({
     firstName: z
         .string()
         .trim()
-        .min(2, "Le nom complet est requis")
-        .refine(
-        (value) => value.split(/\s+/),
-        "Veuillez saisir votre nom complet (prénom et nom)"
-    ),
-
+        .min(2, "Le prénom est requis"),
+        
     lastName: z
-        .string().trim().min(2, "Le nom complet est requis")
-        .refine(
-        (value) => value.split(/\s+/),
-        "Veuillez saisir votre nom complet (prénom et nom)"
-    ),
-    
+        .string()
+        .trim()
+        .min(2, "Le nom est requis"),
+       
     email: z.email("Email invalide"),
 
     password: z
         .string()
-        .min(6, "Minimum 6 caractères")
-        .regex(/[A-Z]/, "Une majuscule requise")
-        .regex(/[a-z]/, "Une majuscule requise")
-        .regex(/[0-9]/, "Un chiffre requis")
-        .regex(/[!@#$%^&*(),.?":{}|<>]/, "Au moins un caractère spécial est requis"),
+        .min(12, "Minimum 8 caractères")
+        .max(128, "maximum 128 caractères")
+        .regex(/[A-Z]/, "Une majuscule est requise")
+        .regex(/[a-z]/, "Une minuscule est requise")
+        .regex(/[0-9]/, "Un chiffre  est requis")
+        .regex(
+            /[!@#$%^&*(),.?":{}|<>]/,
+            "Au moins un caractère spécial est requis"
+        ),
     
     confirmPassword: z
         .string()

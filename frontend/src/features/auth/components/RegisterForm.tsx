@@ -111,7 +111,7 @@ export const RegisterForm = () => {
                             Connectez-vous
                         </span>
                     </p>
-                    
+
                     {/* formulaire */}
                     <form onSubmit={handleSubmit(onSubmit)} className="space-y-6">
                         <div className="grid md:grid-cols-2 gap-5">
@@ -127,7 +127,7 @@ export const RegisterForm = () => {
                                         className="w-full border border-slate-300  rounded-md pl-12 pr-13 py-2 focus:outline-none focus:ring-2 focus:ring-blue-700"
                                     />
                                 </div>
-                                 {errors.lastName && <p className="text-red-500 text-xs mt-1">{errors.lastName.message}</p>}
+                                {errors.lastName && <p className="text-red-500 text-xs mt-1">{errors.lastName.message}</p>}
                             </div>
                             <div>
                                 <label className="block mb-2 text-xs font-bold">Nom</label>
@@ -170,8 +170,12 @@ export const RegisterForm = () => {
                                 />
                                 <input type={showPassword ? "text" : "password"}
                                     placeholder="Créez un mot de passe"
+                                    autoComplete="new-password"
+                                    minLength={12}
+                                    maxLength={128}
+                                    pattern="(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9])(?=.*[!@#$%^&*(),.?&quot;:{}|<>]).*"
                                     {...register("password")}
-                                    className="w-full border border-slate-300 rounded-md pl-12 pr-13 py-2 focus:outline-none focus:ring-2 focus:ring-blue-700  "
+                                    className="w-full border border-slate-300 rounded-md pl-12 pr-13 py-2 focus:outline-none focus:ring-2 focus:ring-blue-700"
                                 />
 
                                 <button type="button" onClick={() => setShowPassword(!showPassword)}
@@ -190,6 +194,9 @@ export const RegisterForm = () => {
                                 <Lock size={18} className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400" />
                                 <input type={showConfirmPassword ? "text" : "password"}
                                     placeholder="Confirmer le mot de passe"
+                                    autoComplete="new-password"
+                                    minLength={12}
+                                    maxLength={128}
                                     {...register("confirmPassword")}
                                     className="w-full border border-slate-300 rounded-md pl-12 pr-13 py-2 focus:outline-none focus:ring-2 focus:ring-blue-700"
                                 />

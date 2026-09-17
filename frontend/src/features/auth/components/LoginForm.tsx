@@ -90,7 +90,8 @@ export const LoginForm = () => {
                                         className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400"
                                     />
                                     <input type={showPassword ? "text" : "password"}
-                                        placeholder="Créez un mot de passe"
+                                        placeholder="Votre mot de passe"
+                                        autoComplete="current-password"
                                         {...register("password")}
                                         className="w-full border border-slate-300 rounded-md pl-12 pr-13 py-2 focus:outline-none focus:ring-2 focus:ring-blue-700"
                                     />
