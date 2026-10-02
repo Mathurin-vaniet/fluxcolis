@@ -47,7 +47,6 @@ export const ParcelModal = ({ isOpen, setIsOpen, title, description, children }:
                     </div>
                 </div>
             </div>
-
         </div>
     )
 }

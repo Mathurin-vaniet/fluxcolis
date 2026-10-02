@@ -55,7 +55,8 @@ export const ParcelStatusChart = ({ pending, inTransit, delivered, cancelled }: 
                             cy="50%"
                             innerRadius={30}
                             outerRadius={50}
-                            paddingAngle={3}
+                                paddingAngle={3}
+                                
                         />
                         <Tooltip />
                     </PieChart>

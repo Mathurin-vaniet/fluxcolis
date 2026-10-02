@@ -1,8 +1,7 @@
 
-import { Route, Routes } from "react-router-dom";
-
 export function PublicRoutes() {
     return (
+        <div></div>
         // <Routes>
         //     <Route path="/" element={<LandingPage />} />
             

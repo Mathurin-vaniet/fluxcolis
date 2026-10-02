@@ -1,10 +1,9 @@
-
 import { useNavigate } from "react-router-dom";
 import { StatCard } from "../../../components/ui/StatCard"
 import { useDashboard } from "../../../hooks/useDashboard";
-import { DateRangePicker } from "../components/DateRangePicker";
 import { useLatestParcels } from "@/hooks/useLatestParcels"
 import { ParcelStatusChart } from "../components/ParcelStatusChart";
+import { ParcelEvolutionChart } from "../components/ParcelEvolutionChart";
 
 
 
@@ -13,7 +12,7 @@ export const OverviewPage = () => {
     const navigate = useNavigate();
 
     const { data: stats, isLoading, error } = useDashboard();
-    
+
     const { data: lastParcels } = useLatestParcels();
 
     if (isLoading) {
@@ -39,7 +38,7 @@ export const OverviewPage = () => {
                 <h1 className="text-xl font-bold text-slate-900">
                     Tableau de bord
                 </h1>
-                <DateRangePicker />
+                {/* <DateRangePicker /> */}
             </div>
             <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-5">
                 <StatCard
@@ -76,17 +75,23 @@ export const OverviewPage = () => {
                     type="cancelled"
                 />
             </div>
+
             {/* Zone graphique */}
-            
+
             <div className="grid gap-3 xl:grid-cols-2">
-                <ParcelStatusChart
+                <ParcelEvolutionChart
                     pending={stats?.pending ?? 0}
                     inTransit={stats?.inTransit ?? 0}
                     delivered={stats?.delivered ?? 0}
                     cancelled={stats?.cancelled ?? 0}
                 />
 
-               
+                <ParcelStatusChart
+                    pending={stats?.pending ?? 0}
+                    inTransit={stats?.inTransit ?? 0}
+                    delivered={stats?.delivered ?? 0}
+                    cancelled={stats?.cancelled ?? 0}
+                />
             </div>
 
             {/* Tableau */}
@@ -152,8 +157,8 @@ export const OverviewPage = () => {
                                         colSpan={5}
                                         className="p-6 py-10 text-center text-sm text-slate-400"
                                     >
-                                            Aucun colis récent disponible
-                                            
+                                        Aucun colis récent disponible
+
                                     </td>
                                 </tr>
                             )}
