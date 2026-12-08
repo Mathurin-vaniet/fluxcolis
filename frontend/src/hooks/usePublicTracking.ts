@@ -1,4 +1,5 @@
-import { getPublicTracking } from "@/api/parcels.api"
+
+import { getPublicTracking } from "@/services/api/parcels.api"
 import { useQuery } from "@tanstack/react-query"
 
 export const usePublicTracking = (trackingNumber: string) => {

@@ -1,6 +1,7 @@
 import { useQuery } from "@tanstack/react-query"
-import { getAdminDashboard, getEmployeeStats } from "../api/parcels.api"
+
 import { useMe } from "./useUsers";
+import { getAdminDashboard, getEmployeeStats } from "@/services/api/parcels.api";
 
 export const useDashboard = () => {
     const { data: user } = useMe();

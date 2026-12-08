@@ -1,6 +1,7 @@
 import { useMutation, useQueryClient } from "@tanstack/react-query"
 import type { LoginDto } from "../types";
-import { loginUser } from "../api/auth.api";
+import { loginUser } from "@/services/api/auth.api";
+
 
 
 export const useLogin = () => {

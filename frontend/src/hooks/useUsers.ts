@@ -1,5 +1,6 @@
+import { getMe, getUserById, getUsers } from "@/services/api/users.api";
 import { useQuery } from "@tanstack/react-query"
-import { getMe, getUserById, getUsers } from "../api/users.api"
+
 
 export const useUsers = () => {
     return useQuery({

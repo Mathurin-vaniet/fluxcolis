@@ -1,6 +1,7 @@
 import { useMutation } from "@tanstack/react-query"
-import { createUser } from "../api/auth.api"
+
 import type { RegisterDto } from "../types"
+import { createUser } from "@/services/api/auth.api"
 
 export const useRegister = () => {
     return useMutation({
