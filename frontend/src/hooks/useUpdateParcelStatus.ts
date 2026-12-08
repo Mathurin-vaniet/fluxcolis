@@ -1,6 +1,6 @@
-
-import { updateParcelStatus } from "@/api/parcels.api";
+import { updateParcelStatus } from "@/services/api/parcels.api";
 import type { ParcelStatus } from "@/types";
+
 import { useMutation, useQueryClient } from "@tanstack/react-query"
 
 

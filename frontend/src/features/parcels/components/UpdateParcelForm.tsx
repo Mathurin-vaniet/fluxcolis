@@ -17,8 +17,6 @@ export const UpdateParcelForm = ({ parcel, onSuccess }: UpdateParcelFormProps) =
     const handleSubmit = ( data: UpdateParcelInput) => {
         console.log("Données envoyées :", data);
 
-        
-        
         mutate(
             {
                 id: parcel.id,

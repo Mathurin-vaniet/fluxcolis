@@ -1,4 +1,5 @@
-import { deleteParcel } from "@/api/parcels.api";
+
+import { deleteParcel } from "@/services/api/parcels.api";
 import { useMutation, useQueryClient } from "@tanstack/react-query"
 
 export const useDeleteParcel = () => {

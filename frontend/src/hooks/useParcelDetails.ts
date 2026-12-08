@@ -1,4 +1,5 @@
-import { getParcelById } from "@/api/parcels.api"
+
+import { getParcelById } from "@/services/api/parcels.api"
 import { useQuery } from "@tanstack/react-query"
 
 export const useParcelDetails = (id: string | null)  =>{

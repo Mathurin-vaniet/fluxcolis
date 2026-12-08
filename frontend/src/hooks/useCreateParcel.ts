@@ -1,4 +1,4 @@
-import { createParcel } from "@/api/parcels.api"
+import { createParcel } from "@/services/api/parcels.api"
 import type { CreateParcelInput, Parcel } from "@/types"
 import { useMutation, useQueryClient, } from "@tanstack/react-query"
 

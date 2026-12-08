@@ -1,4 +1,5 @@
-import { getLatestParcels } from "@/api/parcels.api"
+
+import { getLatestParcels } from "@/services/api/parcels.api"
 import type { LatestParcelRow } from "@/types"
 import { useQuery } from "@tanstack/react-query"
 

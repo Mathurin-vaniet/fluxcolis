@@ -1,4 +1,5 @@
-import { getParcelTrackingHistory } from "@/api/parcels.api"
+
+import { getParcelTrackingHistory } from "@/services/api/parcels.api"
 import type { TrackingHistory } from "@/types"
 import { useQuery } from "@tanstack/react-query"
 
