@@ -1,4 +1,4 @@
-import type { LoginDto, LoginResponse, RegisterDto, User } from "../types"
+import type { LoginDto, LoginResponse, RegisterDto, User } from "@/types"
 import { api } from "./axios"
 
 export const createUser = async (data: RegisterDto ): Promise<User> => {

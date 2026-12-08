@@ -1,5 +1,5 @@
 
-import type { User } from "../types"
+import type { User } from "@/types"
 import { api } from "./axios"
 
 export const getUsers = async (): Promise<User[]> => {

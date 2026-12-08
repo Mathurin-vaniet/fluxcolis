@@ -1,4 +1,4 @@
-import type { CreateParcelInput, DashboardStats, LatestParcelRow, Parcel, PublicTrackingResponse, TrackingHistory, UpdateParcelInput, UpdateParcelStatusInput } from "../types";
+import type { CreateParcelInput, DashboardStats, LatestParcelRow, Parcel, PublicTrackingResponse, TrackingHistory, UpdateParcelInput, UpdateParcelStatusInput } from "@/types";
 import { api } from "./axios"
 
 
