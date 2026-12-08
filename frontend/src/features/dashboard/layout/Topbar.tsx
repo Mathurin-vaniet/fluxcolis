@@ -1,15 +1,10 @@
 import { useLogout } from "@/hooks/useLogout";
 import { LogOut, User } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
-
+import type { User as UserType } from "@/types";
 
 interface TopbarProps {
-    user: {
-        firstName: string;
-        lastName: string;
-        email: string;
-        role:  "ADMIN" | "EMPLOYEE";
-    }
+    user: UserType;
 }
 
 export const Topbar = ({ user }: TopbarProps) => {
